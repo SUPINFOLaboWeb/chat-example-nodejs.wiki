@@ -16,7 +16,7 @@ L’application devra contenir un ensemble de pages dont en voici la liste :
 Vous pouvez bien entendu ajouter d’autre pages selon vos besoins.
 
 ### Le Chat
-Le chat devra permettre à n’importe quel utilisateur d’envoyer des messages à d’autre utilisateurs. Afin de ne pas avoir tout les utilisateurs à parler à tout les utilisateur, un système de “ rooms” devra être mis en place.
+Le chat devra permettre à n’importe quel utilisateur d’envoyer des messages à d’autre utilisateurs. Afin de compartimenter les discussions entre utilisateurs, un système de “ rooms” devra être mis en place.
 
 Une “ room “ est un espace d’échange réservé à nombre d’utilisateurs limités. Chaque utilisateur peut créer une ou plusieurs “ room “. Pour chaque room, l’utilisateur ayant créée la chambre pourra inviter d’autre utilisateurs par leur pseudo.
 
